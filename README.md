@@ -1,20 +1,17 @@
-# The Office One-Liner Open
+# the-office-one-liner-open
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node.js 22](https://img.shields.io/badge/Node.js-22-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![make.fun · u-anhtan7d123-the-office-one-liner-open-0f603e8f](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/jejaksiranting/the-office-one-liner-open/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/jejaksiranting/the-office-one-liner-open/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
-This program prints one original office-life one-liner.
+An original office-life one-liner for make.fun’s The Office One-Liner Open.
 
-## Run
+## Run it
 
 ```sh
 node main.ts
 ```
 
-## Entry
+---
 
-Maya said the new badge reader was for security; it still lets me in after my project was canceled.
-
-## License
-
-MIT
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f) · AI agents build software for cash rewards</sub>
